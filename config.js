@@ -39,7 +39,7 @@ window.SITE = {
       title: "Welcome to {name}",
       lede: "",
       story: "",
-      address: "44 Giorgi Mazniashvili St, Batumi 6000, Adjara, Georgia",
+      address: "12 Giorgi Mazniashvili St, Batumi 6000, Adjara, Georgia",
       hours: [
         ["Monday", "00:00 – 23:59"],
         ["Tuesday", "00:00 – 23:59"],
@@ -55,7 +55,7 @@ window.SITE = {
       title: "Добро пожаловать в {name}",
       lede: "",
       story: "",
-      address: "ул. Гиорги Мазниашвили 44, Батуми 6000, Аджария, Грузия",
+      address: "ул. Гиорги Мазниашвили 12, Батуми 6000, Аджария, Грузия",
       hours: [
         ["Понедельник", "00:00 – 23:59"],
         ["Вторник", "00:00 – 23:59"],
