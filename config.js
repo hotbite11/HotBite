@@ -1,7 +1,7 @@
 /* ====== რესტორანი: Hot Bite ====== */
 window.SITE = {
   name: { ka: "ჰოთ ბაითი", en: "Hot Bite", ru: "Hot Bite" },
-  logo: "assets/logo.webp",
+  logo: "logo.webp",
   phone: "595 52 55 67",
   currency: "₾",
 
